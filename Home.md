@@ -6,4 +6,7 @@ Built-in basic datatypes:
 ![BasicSSharpDataTypes](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/CSharpTypes.jpg)
 
 String methods:
-![BasicSSharpDataTypes](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/StringOperations.jpg)
+![BasicStringMethods](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/StringOperations.jpg)
+
+Escape Characters:
+![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/EscapeCharacters.jpg)
