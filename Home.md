@@ -10,3 +10,6 @@ String methods:
 
 Escape Characters:
 ![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/EscapeCharacters.png)
+
+Parameter Modifiers:
+![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/ParameterModifiers.png)
