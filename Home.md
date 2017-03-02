@@ -13,3 +13,6 @@ Escape Characters:
 
 Parameter Modifiers:
 ![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/ParameterModifiers.png)
+
+Members of System.Array:
+![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/MembersOfSystemArray.png)
