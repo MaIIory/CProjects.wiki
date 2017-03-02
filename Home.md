@@ -5,6 +5,9 @@ Some basic information:
 Built-in basic datatypes:
 ![BasicSSharpDataTypes](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/CSharpTypes.jpg)
 
+Parsing - fetching from string, e.x. System.Int32.Parse("102");
+Casting - changing variable type, e.x. (System.Int32)floatVar
+
 String methods:
 ![BasicStringMethods](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/StringOperations.jpg)
 
