@@ -2,6 +2,9 @@ Welcome to the CProjects wiki!
 
 Some basic information:
 
+Class Hierarchy
+![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/ClassHierarchy.png)
+
 Built-in basic datatypes:
 ![BasicSSharpDataTypes](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/CSharpTypes.jpg)
 
