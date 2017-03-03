@@ -2,9 +2,6 @@ Welcome to the CProjects wiki!
 
 Some basic information:
 
-Class Hierarchy
-![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/ClassHierarchy.png)
-
 Built-in basic datatypes:
 ![BasicSSharpDataTypes](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/CSharpTypes.jpg)
 
@@ -22,3 +19,17 @@ Parameter Modifiers:
 
 Members of System.Array:
 ![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/MembersOfSystemArray.png)
+
+ValueType vs Reference Type:
+
+![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/ClassHierarchy.png)
+
+Structures, Numerical data and Enums are Value Type while Classes are reference type
+
+Passing reference types to a method:
+The golden rule to keep in mind when
+passing reference types is the following:
+• If a reference type is passed by reference, the callee may change the values of the
+object’s state data, as well as the object it is referencing.
+• If a reference type is passed by value, the callee may change the values of the object’s
+state data but not the object it is referencing.
