@@ -20,7 +20,7 @@ Parameter Modifiers:
 Members of System.Array:
 ![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/MembersOfSystemArray.png)
 
-ValueType vs Reference Type:
+# **ValueType vs Reference Type:**
 
 ![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/ClassHierarchy.png)
 
@@ -28,10 +28,15 @@ Value types are stored on the stack but reference types on the heap
 
 Structures, Numerical data and Enums are Value Type while Classes are reference type
 
-Passing reference types to a method:
+**Passing reference types to a method:**
+
 The golden rule to keep in mind when
 passing reference types is the following:
 * If a reference type is passed by reference, the callee may change the values of the
 object’s state data, as well as the object it is referencing.
 * If a reference type is passed by value, the callee may change the values of the object’s
 state data but not the object it is referencing.
+
+**Assignement:**
+During assignement of new value type object it is copied to new variable (except class members in case of structures) 
+while during assignement of new reference type only reference is copied, so it still pointing at the same object in memory.
