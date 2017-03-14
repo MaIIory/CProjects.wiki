@@ -51,3 +51,9 @@ while during assignement of new reference type only reference is copied, so it s
 * Chaining constructors, e.g: public Car(string carName) : this(carName, 0) { //additional code }
 
 ## STATIC keyword
+* Data of a class, e.g. public static double currInterestRate = 0.04;
+* Methods of a class, e.g. public static void SetInterestRate(double newRate) { //code }
+* Properties of a class
+* A constructor, e.g. static SavingsAccount() { Console.WriteLine("In static ctor!"); }
+* The entire class definition, e.g. static class TimeUtilClass {}
+* In conjunction with the C# using keyword
