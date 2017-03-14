@@ -46,7 +46,7 @@ state data but not the object it is referencing.
 During assignement of new value type object it is copied to new variable (except class members in case of structures) 
 while during assignement of new reference type only reference is copied, so it still pointing at the same object in memory.
 
-![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/ValueTypeVsReferenceType.png)
+![ValueTypeVsReferenceType](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/ValueTypeVsReferenceType.png)
 
 ## THIS keyword is used for:
 * Indication current instance, e.g. this.name = name;
