@@ -5,3 +5,11 @@
 * Encapsulation: How does this language hide an object’s internal implementation details and preserve data integrity?
 * Inheritance: How does this language promote code reuse?
 * Polymorphism: How does this language let you treat related objects in a similar way?
+
+## Access Modifiers
+
+<img>
+
+Default: 
+* Members are private
+* Classes are internal
