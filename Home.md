@@ -1,26 +1,31 @@
 Welcome to the CProjects wiki!
 
-Some basic information:
+# C# BASICS
 
-Built-in basic datatypes:
+## Basic datatypes:
+
 ![BasicSSharpDataTypes](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/CSharpTypes.jpg)
 
-Parsing - fetching from string, e.x. System.Int32.Parse("102");
-Casting - changing variable type, e.x. (System.Int32)floatVar
+### Parsing vs Casting
 
-String methods:
+Parsing - fetching from string, e.g. System.Int32.Parse("102");
+Casting - changing variable type, e.g. (System.Int32)floatVar
+
+## Basic string methods:
+
 ![BasicStringMethods](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/StringOperations.jpg)
 
 Escape Characters:
+
 ![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/EscapeCharacters.png)
 
-Parameter Modifiers:
+## Parameter Modifiers:
 ![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/ParameterModifiers.png)
 
-Members of System.Array:
+## Members of System.Array:
 ![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/MembersOfSystemArray.png)
 
-# **ValueType vs Reference Type:**
+## **ValueType vs Reference Type:**
 
 ![EscapeCharacters](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/ClassHierarchy.png)
 
@@ -41,6 +46,8 @@ state data but not the object it is referencing.
 During assignement of new value type object it is copied to new variable (except class members in case of structures) 
 while during assignement of new reference type only reference is copied, so it still pointing at the same object in memory.
 
-# THIS keyword is used for:
+## THIS keyword is used for:
 * Indication current instance, e.g. this.name = name;
 * Chaining constructors, e.g: public Car(string carName) : this(carName, 0) { //additional code }
+
+## STATIC keyword
