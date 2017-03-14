@@ -41,5 +41,6 @@ state data but not the object it is referencing.
 During assignement of new value type object it is copied to new variable (except class members in case of structures) 
 while during assignement of new reference type only reference is copied, so it still pointing at the same object in memory.
 
-# THIS keyword
-
+# THIS keyword is used for:
+* Indication current instance, e.g. this.name = name;
+* Chaining constructors, e.g: public Car(string carName) : this(carName, 0) { //additional code }
