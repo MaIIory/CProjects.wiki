@@ -40,3 +40,6 @@ state data but not the object it is referencing.
 **Assignement:**
 During assignement of new value type object it is copied to new variable (except class members in case of structures) 
 while during assignement of new reference type only reference is copied, so it still pointing at the same object in memory.
+
+# THIS keyword
+
