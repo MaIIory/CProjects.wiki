@@ -6,6 +6,13 @@
 * Inheritance: How does this language promote code reuse?
 * Polymorphism: How does this language let you treat related objects in a similar way?
 
+## Few basic terms
+### Abstract - method that has to be overriden but does not provide default implementation 
+vs
+### Virtual - method that could be overriden and provides default implementation
+
+
+
 ## Access Modifiers
 
 ![AccessModifiers](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/AccessModifiers.png)
