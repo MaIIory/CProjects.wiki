@@ -8,7 +8,7 @@
 
 ## Few basic terms
 Abstract - method that has to be overriden but does not provide default implementation
-vs
+<br>vs
 Virtual - method that could be overriden and provides default implementation
 
 Overloaded - (Preciążenie metody) - dodatkowe opcje wywołania metody 
