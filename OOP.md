@@ -21,15 +21,7 @@ Default access modifiers:
 * Members are private
 * Classes are internal
 
-## Properties - new get and set mechanism
+## Properties - new get and set mechanism provided by .NET
 
 Example:
-        //GET and SET implementation compliant with .NET properties
-        public float Pay
-        {
-            get { return currPay; }
-            set {
-                if (value < 1200)
-                    Console.WriteLine("Employee can't earn less than 1200!");
-                else
-                    currPay = value; } }
+![Properties](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/Properties.png)
