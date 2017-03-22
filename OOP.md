@@ -2,8 +2,7 @@
 
 ## Basic class skeleton
 class Employee
-{
-
+{<br/>
 // Field Data
 // Constructors
 // Methods
