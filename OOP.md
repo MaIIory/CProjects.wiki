@@ -1,5 +1,14 @@
 # Object-oriented programming
 
+## Basic class skeleton
+class Employee
+{
+// Field Data
+// Constructors
+// Methods
+// Properties
+}
+
 ## Core principles, called the pillars of object-oriented programming (OOP):
 
 * Encapsulation: How does this language hide an object’s internal implementation details and preserve data integrity?
