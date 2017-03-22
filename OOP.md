@@ -1,5 +1,9 @@
 # Object-oriented programming
 
+## Structures vs Classes
+* Structures are value type. Sealed (can't be extended).
+* Classes are reference type. Can't be extended.
+
 
 ## Core principles, called the pillars of object-oriented programming (OOP):
 
