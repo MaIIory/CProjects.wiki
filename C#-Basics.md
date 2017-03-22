@@ -59,3 +59,7 @@ while during assignement of new reference type only reference is copied, so it s
 * A constructor, e.g. static SavingsAccount() { Console.WriteLine("In static ctor!"); }
 * The entire class definition, e.g. static class TimeUtilClass {}
 * In conjunction with the C# using keyword
+
+## CONST and READONLY keywords
+* const - implicitly static, must be assigned with declaration, e.g. public const float PI = 3.14f;
+* readonly - not static, may be assigned during runtime in ctor, e.g. public readonly DateTime startDate;
