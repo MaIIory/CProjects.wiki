@@ -1,13 +1,13 @@
 # Object-oriented programming
 
 ## Basic class skeleton
-class Employee
+class Employee<br/>
 {<br/>
-// Field Data
-// Constructors
-// Methods
-// Properties
-}
+// Field Data<br/>
+// Constructors<br/>
+// Methods<br/>
+// Properties<br/>
+}<br/>
 
 ## Core principles, called the pillars of object-oriented programming (OOP):
 
