@@ -32,5 +32,5 @@ Default access modifiers:
 
 ## Properties - new get and set mechanism provided by .NET
 
-Example:
+Example:<br/>
 ![Properties](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/Properties.png)
