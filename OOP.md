@@ -1,13 +1,5 @@
 # Object-oriented programming
 
-## Basic class skeleton
-class Employee<br/>
-{<br/>
-// Field Data<br/>
-// Constructors<br/>
-// Methods<br/>
-// Properties<br/>
-}<br/>
 
 ## Core principles, called the pillars of object-oriented programming (OOP):
 
@@ -22,6 +14,17 @@ class Employee<br/>
 * Overloaded - (Preciążenie metody) - dodatkowe opcje wywołania metody 
 * Overriden - (Przesłonięcie metody) - nadpisanie implementacji metody
 
+# Encapsulation
+
+## Basic class skeleton
+class Employee<br/>
+{<br/>
+// Field Data<br/>
+// Constructors<br/>
+// Methods<br/>
+// Properties<br/>
+}<br/>
+
 ## Access Modifiers
 
 ![AccessModifiers](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/AccessModifiers.png)
@@ -34,3 +37,8 @@ Default access modifiers:
 
 Example:<br/>
 ![Properties](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/Properties.png)
+
+# Inheritance and Polimorphism
+
+SEALED keyword <br/>
+Classes marked as sealed can't be inherited
