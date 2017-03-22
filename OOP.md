@@ -41,4 +41,4 @@ Example:<br/>
 # Inheritance and Polimorphism
 
 SEALED keyword <br/>
-Classes marked as sealed can't be inherited
+Classes marked as sealed can't be extended
