@@ -8,8 +8,8 @@ Welcome to the CProjects wiki!
 
 ### Parsing vs Casting
 
-Parsing - fetching from string, e.g. System.Int32.Parse("102");
-Casting - changing variable type, e.g. (System.Int32)floatVar
+* Parsing - fetching from string, e.g. System.Int32.Parse("102");
+* Casting - changing variable type, e.g. (System.Int32)floatVar
 
 ## Basic string methods:
 
