@@ -17,6 +17,19 @@
 
 ![AccessModifiers](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/AccessModifiers.png)
 
-Default: 
+Default access modifiers: 
 * Members are private
 * Classes are internal
+
+## Properties - new get and set mechanism
+
+Example:
+        //GET and SET implementation compliant with .NET properties
+        public float Pay
+        {
+            get { return currPay; }
+            set {
+                if (value < 1200)
+                    Console.WriteLine("Employee can't earn less than 1200!");
+                else
+                    currPay = value; } }
