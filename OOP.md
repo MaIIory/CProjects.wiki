@@ -48,5 +48,5 @@ SEALED keyword <br/>
 Classes marked as sealed can't be extended
 
 
-BASE keyword is used to call parent constructor different than default one:
+BASE keyword is used to call parent constructor different than default one:<br/>
 ![BaseKeyword](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/BaseKeyword.png)
