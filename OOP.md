@@ -65,5 +65,7 @@ In inheritance context this keyword is used to call parent constructor different
 
 ![OverrideAndBaseKeyword](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/OverrideAndBaseKeyword.png)
 
+Note: You can override method without 'override' keyword - in that it is called 'shadowing'
+
 ## ABSTRACT keyword
 This keyword makes all class abstract - the instance of the class can't be created. In addition all methods marked as abstract within abstract class must be implemnted in derived classes.
