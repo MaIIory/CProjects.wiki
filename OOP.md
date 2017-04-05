@@ -59,6 +59,10 @@ In inheritance context this keyword is used to call parent constructor different
 
 ## VIRTUAL keyword
 
-## OVERRIDE keyword
+![VirtualKeyword](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/VirtualKeyword.png)
+
+## OVERRIDE keyword (and BASE keyword [in polymorphic context])
+
+![OverrideAndBaseKeyword](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/OverrideAndBaseKeyword.png)
 
 ## ABSTRACT keyword
