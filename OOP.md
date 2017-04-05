@@ -56,3 +56,9 @@ In inheritance context this keyword is used to call parent constructor different
 
 * Overloaded - (Preciążenie metody) - dodatkowe opcje wywołania metody 
 * Overriden - (Przesłonięcie metody) - nadpisanie implementacji metody
+
+## VIRTUAL keyword
+
+## OVERRIDE keyword
+
+## ABSTRACT keyword
