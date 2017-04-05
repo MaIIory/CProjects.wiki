@@ -61,5 +61,7 @@ while during assignement of new reference type only reference is copied, so it s
 * In conjunction with the C# using keyword
 
 ## CONST and READONLY keywords
-* const - implicitly static, must be assigned with declaration, e.g. public const float PI = 3.14f;
-* readonly - not static, may be assigned during runtime in ctor, e.g. public readonly DateTime startDate;
+* const - implicitly static, must be assigned with declaration, e.g.:<br/>
+public const float PI = 3.14f;
+* readonly - not static, may be assigned during runtime in ctor, e.g.:<br/>
+public readonly DateTime startDate;
