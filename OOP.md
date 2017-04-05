@@ -66,3 +66,4 @@ In inheritance context this keyword is used to call parent constructor different
 ![OverrideAndBaseKeyword](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/OverrideAndBaseKeyword.png)
 
 ## ABSTRACT keyword
+This keyword makes all class abstract - the instance of the class can't be created
