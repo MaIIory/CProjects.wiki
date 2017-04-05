@@ -42,12 +42,18 @@ Default access modifiers:
 Example:<br/>
 ![Properties](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/Properties.png)
 
-# Inheritance and Polimorphism
+# Inheritance
 
-SEALED keyword <br/>
+## To build hierarchies of related types you can use:
+* classical inheritance ("is-a" relation)
+* containment ("has-a" relation)
+* nested types (inner classes)
+
+## SEALED keyword <br/>
 Classes marked as sealed can't be extended
 
-
-BASE keyword is used to call parent constructor different than default one:<br/>
+## BASE keyword<br/>
+In inheritance context this keyword is used to call parent constructor different than default one:<br/>
 ![BaseKeyword](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/BaseKeyword.png)
-The keyword may be used also for polymorphysm
+
+# Polimorphism
