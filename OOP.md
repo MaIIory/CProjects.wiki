@@ -75,3 +75,7 @@ This keyword makes all class abstract - the instance of the class can't be creat
 ## AS keyword
 
 ![AsKeyword](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/AsKeyword.png)
+
+## IS keyword
+
+![IsKeyword](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/IsKeyword.png)
