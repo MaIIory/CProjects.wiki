@@ -43,7 +43,7 @@ Example:<br/>
 * nested types (inner classes)
 
 ## SEALED keyword <br/>
-Classes marked as sealed can't be extended
+Classes or methods marked as sealed can't be extended
 
 ## BASE keyword<br/>
 In inheritance context this keyword is used to call parent constructor different than default one:<br/>
