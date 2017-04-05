@@ -70,6 +70,8 @@ Note: You can override method (or other member) without 'override' keyword - in 
 ## ABSTRACT keyword
 This keyword makes all class abstract - the instance of the class can't be created. In addition all methods marked as abstract within abstract class must be implemnted in derived classes.
 
+![AbstractKeyword](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/AbstractKeyword.png)
+
 ## AS keyword
 
 ![AsKeyword](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/AsKeyword.png)
