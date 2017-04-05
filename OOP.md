@@ -50,3 +50,4 @@ Classes marked as sealed can't be extended
 
 BASE keyword is used to call parent constructor different than default one:<br/>
 ![BaseKeyword](https://raw.githubusercontent.com/MaIIory/CProjects/master/images/BaseKeyword.png)
+The keyword may be used also for polymorphysm
