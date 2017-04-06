@@ -37,6 +37,8 @@ Example:<br/>
 
 # Inheritance
 
+Note: All types derives from Object class
+
 ## To build hierarchies of related types you can use:
 * classical inheritance ("is-a" relation)
 * containment ("has-a" relation)
