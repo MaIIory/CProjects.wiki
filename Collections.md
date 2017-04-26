@@ -1,5 +1,5 @@
 Basic namespaces:
 
-System.Array
-System.Collections
-System.Collections.Generics
+System.Array 
+System.Collections (non-generic collections) 
+System.Collections.Generics (generic collections)
