@@ -24,10 +24,10 @@ Example:<br/>
 // taking two integers and returning an integer.<br/>
 public delegate int BinaryOp(int x, int y);<br/>
 
-sealed class **BinaryOp** : System.MulticastDelegate
-{
-public **int** Invoke(**int x, int y**);
-public IAsyncResult BeginInvoke(**int x, int y,**
-AsyncCallback cb, object state);
-public **int** EndInvoke(IAsyncResult result);
-}
+sealed class **BinaryOp** : System.MulticastDelegate<br/>
+{<br/>
+public **int** Invoke(**int x, int y**);<br/>
+public IAsyncResult BeginInvoke(**int x, int y,**<br/>
+AsyncCallback cb, object state);<br/>
+public **int** EndInvoke(IAsyncResult result);<br/>
+}<br/>
