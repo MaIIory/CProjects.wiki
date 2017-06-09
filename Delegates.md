@@ -6,7 +6,7 @@ important pieces of information.
 * The return type (if any) of this method
 
 C# delegate type definition results in a sealed class with three compiler-generated
-methods whose parameter and return types are based on the delegate’s declaration. Do note that the class derives from System.MulticastDelegate. The following pseudocode approximates the basic pattern:
+methods whose parameter and return types are based on the delegate’s declaration. Do note that the class derives from System.MulticastDelegate and System.Delegate. The following pseudocode approximates the basic pattern:
 
 // This is only pseudo-code!<br/>
 public sealed class DelegateName : System.MulticastDelegate<br/>
