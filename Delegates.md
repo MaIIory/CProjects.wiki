@@ -1,4 +1,4 @@
-A delegate is a type-safe object that points to another method (or possibly a list of
+<t/>A delegate is a type-safe object that points to another method (or possibly a list of
 methods) in the application, which can be invoked at a later time. Specifically, a delegate maintains three
 important pieces of information.
 * The address of the method on which it makes calls
