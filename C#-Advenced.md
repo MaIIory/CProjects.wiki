@@ -4,13 +4,13 @@ C# language provides the capability to design custom classes and structures that
 
 `// Add the indexer to the existing class definition.
 public class PersonCollection : IEnumerable
+{
+   private ArrayList arPeople = new ArrayList();
+   // Custom indexer for this class.
+   public Person this[int index]
    {
-private ArrayList arPeople = new ArrayList();
-// Custom indexer for this class.<br/>
-public Person this[int index]<br/>
-{<br/>
-get { return (Person)arPeople[index]; }<br/>
-set { arPeople.Insert(index, value); }<br/>
-}<br/>
-...<br/>
-}<br/>`
+      get { return (Person)arPeople[index]; }
+      set { arPeople.Insert(index, value); }
+   }
+...
+}`
