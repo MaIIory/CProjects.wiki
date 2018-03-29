@@ -14,3 +14,5 @@ LINQ to SQL An earlier-generation object-relational mapper. It works well for le
 Datasets The oldest of the three modeling technologies. It is designed primarily for rapid development of "forms over data" applications in which you are not processing huge amounts of data or performing complex queries or transformations. A DataSet object consists of DataTable and DataRow objects that logically resemble SQL database objects much more than .NET objects. For relatively simple applications based on SQL data sources, datasets might still be a good choice.
 
 There is no requirement to use any of these technologies. In some scenarios, especially where performance is critical, you can simply use a DataReader object to read from the database and copy the values that you need into a collection object such as List<T>.
+
+You can use SQLite to store and retrieve data in a light-weight database on the users device. This guide shows you how.
