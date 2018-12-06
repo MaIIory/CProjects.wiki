@@ -20,3 +20,5 @@ The oldest of the three modeling technologies. It is designed primarily for rapi
 There is no requirement to use any of these technologies. In some scenarios, especially where performance is critical, you can simply use a DataReader object to read from the database and copy the values that you need into a collection object such as List<T>.
 
 You can use SQLite to store and retrieve data in a light-weight database on the users device. This guide shows you how.
+
+SQL Basics
