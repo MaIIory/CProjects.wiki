@@ -4,13 +4,12 @@ C6NET5 #569 page
 
 Official technical documentation: https://docs.microsoft.com/en-us/ 
 
-Draw education plan:
+# Draw education:
 
-Code snippets:
-<br>
+# Code snippets:<br>
 cw -> Console.WriteLine();<br>
 try -> try-catch block
 
-Shortcuts:
-Ctrl + F5 -> Run application
-Shift + Ctrl + B -> Compile project
+# Shortcuts:<br>
+Ctrl + F5<tab>-> Run application<br>
+Shift + Ctrl + B<tab>-> Compile project
