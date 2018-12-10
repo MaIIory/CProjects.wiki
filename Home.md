@@ -7,7 +7,9 @@ Official technical documentation: https://docs.microsoft.com/en-us/
 Draw education plan:
 
 Code snippets:
-cw -> Console.WriteLine();
+<br>
+cw -> Console.WriteLine();<br>
+try -> try-catch block
 
 Shortcuts:
 Ctrl + F5 -> Run application
