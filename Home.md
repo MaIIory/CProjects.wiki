@@ -6,7 +6,7 @@ Official technical documentation: https://docs.microsoft.com/en-us/
 
 ### Education plan:
 
-### Code snippets:<br>
+### Code snippets (+ tab,tab):<br>
 cw -> Console.WriteLine();<br>
 try -> try-catch block
 
