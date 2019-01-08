@@ -12,6 +12,7 @@ try -> try-catch block
 
 ### Shortcuts:<br>
 F5<t>-> Run application with debug<br>
+Shift + F5 -> Stop debugging<br>
 Ctrl + F5<t>-> Run application without debug<br>
 Shift + Ctrl + B<t>-> Compile project<br>
 <br>
