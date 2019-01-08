@@ -11,11 +11,12 @@ cw -> Console.WriteLine();<br>
 try -> try-catch block
 
 ### Shortcuts:<br>
-F5<t><br>-> Run application with debug
+F5<t>-> Run application with debug<br>
 Ctrl + F5<t>-> Run application without debug<br>
-Shift + Ctrl + B<t>-> Compile project
-
-Debugging:
-F9 -> breakpoint
-F10 -> Step Over
-F11 -> Step Into (e.x. method)
+Shift + Ctrl + B<t>-> Compile project<br>
+<br>
+Debugging:<br>
+F9 -> breakpoint<br>
+F10 -> Step Over<br>
+F11 -> Step Into (e.x. method)<br>
+Shift + F11 -> Step Out<br>
