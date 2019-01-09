@@ -4,13 +4,11 @@ C6NET5 #569 page
 
 Official technical documentation: https://docs.microsoft.com/en-us/ 
 
-### Education plan:
-
-### Code snippets (+ tab,tab):<br>
+### VS Code snippets (+ tab,tab):<br>
 cw -> Console.WriteLine();<br>
 try -> try-catch block
 
-### Shortcuts:<br>
+### VS Shortcuts:<br>
 F5<t>-> Run application with debug<br>
 Shift + F5 -> Stop debugging<br>
 Ctrl + F5<t>-> Run application without debug<br>
