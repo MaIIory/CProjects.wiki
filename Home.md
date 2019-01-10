@@ -6,7 +6,8 @@ Official technical documentation: https://docs.microsoft.com/en-us/
 
 ### VS Code snippets (+ tab,tab):<br>
 cw -> Console.WriteLine();<br>
-try -> try-catch block
+try -> try-catch block<br>
+ctor -> basic constructor<br>
 
 ### VS Shortcuts:<br>
 F5<t>-> Run application with debug<br>
