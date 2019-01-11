@@ -8,6 +8,7 @@ Official technical documentation: https://docs.microsoft.com/en-us/
 cw -> Console.WriteLine();<br>
 try -> try-catch block<br>
 ctor -> basic constructor<br>
+prop -> properties skeleton
 
 ### VS Shortcuts:<br>
 F5<t>-> Run application with debug<br>
