@@ -26,4 +26,8 @@ SQL Basics TODO
 ## Code-First Migration
 
 How to start:<br>
-Add-Migration 
+Add-Migration <migrationName>
+Add-Migration <migrationName> -context <DbContextName>
+Add-Migration <migrationName> -context <DbContextName> -force
+Update-Database
+Remove-Migration
