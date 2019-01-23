@@ -239,10 +239,17 @@ ALTER COLUMN column_name datatype;
     INDEX - Used to create and retrieve data from the database very quickly
 
 
+VIEW Statement
 
-```
+In SQL, a view is a virtual table based on the result-set of an SQL statement.
 
+A view contains rows and columns, just like a real table. The fields in a view are fields from one or more real tables in the database.
 
+You can add SQL functions, WHERE, and JOIN statements to a view and present the data as if the data were coming from one single table.
 
-```
+```sql
+CREATE VIEW [Brazil Customers] AS
+SELECT CustomerName, ContactName
+FROM Customers
+WHERE Country = "Brazil"; 
 ```
