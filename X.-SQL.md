@@ -91,7 +91,30 @@ SELECT CustomerID AS ID, CustomerName AS Customer FROM Customers;
     FULL (OUTER) JOIN: Return all records when there is a match in either left or right table
 
 ### INNER JOIN
-
+The INNER JOIN keyword selects records that have matching values in both tables.
+```sql
 SELECT Orders.OrderID, Customers.CustomerName
 FROM Orders
-INNER JOIN Customers ON Orders.CustomerID = Customers.CustomerID; 
+INNER JOIN Customers ON Orders.CustomerID = Customers.CustomerID;
+```
+
+### LEFT JOIN
+The LEFT JOIN keyword returns all records from the left table (table1), and the matched records from the right table (table2). The result is NULL from the right side, if there is no match.
+
+The following SQL statement will select all customers, and any orders they might have:
+```sql
+SELECT Customers.CustomerName, Orders.OrderID
+FROM Customers
+LEFT JOIN Orders ON Customers.CustomerID = Orders.CustomerID
+ORDER BY Customers.CustomerName;
+```
+### RIGHT JOIN
+The RIGHT JOIN keyword returns all records from the right table (table2), and the matched records from the left table (table1). The result is NULL from the left side, when there is no match
+
+The following SQL statement will return all employees, and any orders they might have placed:
+```sql
+SELECT Orders.OrderID, Employees.LastName, Employees.FirstName
+FROM Orders
+RIGHT JOIN Employees ON Orders.EmployeeID = Employees.EmployeeID
+ORDER BY Orders.OrderID;
+```
