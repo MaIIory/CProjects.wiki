@@ -32,3 +32,16 @@ The INSERT INTO statement is used to insert new records in a table.
 INSERT INTO Customers (CustomerName, ContactName, Address, City, PostalCode, Country)
 VALUES ('Cardinal', 'Tom B. Erichsen', 'Skagen 21', 'Stavanger', '4006', 'Norway');
 ```
+
+### UPDATE
+The UPDATE statement is used to modify the existing records in a table.
+```sql
+UPDATE Customers SET ContactName = 'Alfred Schmidt', City= 'Frankfurt' WHERE CustomerID = 1;
+```
+
+### DELETE
+The DELETE statement is used to delete existing records in a table.
+```sql
+DELETE FROM Customers WHERE CustomerName='Alfreds Futterkiste';
+```
+
