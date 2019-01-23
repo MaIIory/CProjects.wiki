@@ -91,3 +91,7 @@ SELECT CustomerID AS ID, CustomerName AS Customer FROM Customers;
     FULL (OUTER) JOIN: Return all records when there is a match in either left or right table
 
 ### INNER JOIN
+
+SELECT Orders.OrderID, Customers.CustomerName
+FROM Orders
+INNER JOIN Customers ON Orders.CustomerID = Customers.CustomerID; 
