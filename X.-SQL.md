@@ -17,8 +17,9 @@ The Most Important SQL Commands
 
 ### WHERE
 The WHERE clause is used to filter records. The WHERE clause can be combined with AND, OR, and NOT operators.
+```sql
 SELECT * FROM Customers WHERE Country='Germany' AND City='Berlin';
-
+```
 ### ORDER BY
 The ORDER BY keyword is used to sort the result-set in ascending (ASC) or descending order (DESC).
 SELECT * FROM Customers ORDER BY Country DESC; 
