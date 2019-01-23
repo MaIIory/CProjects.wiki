@@ -25,3 +25,10 @@ The ORDER BY keyword is used to sort the result-set in ascending (ASC) or descen
 ```sql
 SELECT * FROM Customers ORDER BY Country DESC; 
 ```
+
+### INSERT INTO
+The INSERT INTO statement is used to insert new records in a table.
+```sql
+INSERT INTO Customers (CustomerName, ContactName, Address, City, PostalCode, Country)
+VALUES ('Cardinal', 'Tom B. Erichsen', 'Skagen 21', 'Stavanger', '4006', 'Norway');
+```
