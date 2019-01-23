@@ -158,3 +158,91 @@ FROM Customers
 GROUP BY Country
 HAVING COUNT(CustomerID) > 5;
 ```
+
+### EXISTS
+The EXISTS operator is used to test for the existence of any record in a subquery.
+The EXISTS operator returns true if the subquery returns one or more records.
+The following SQL statement returns TRUE and lists the suppliers with a product price less than 20:
+```sql
+SELECT SupplierName
+FROM Suppliers
+WHERE EXISTS (SELECT ProductName FROM Products WHERE SupplierId = Suppliers.supplierId AND Price < 20); 
+```
+
+ANY ALL
+The ANY and ALL operators are used with a WHERE or HAVING clause.
+The ANY operator returns true if any of the subquery values meet the condition.
+The ALL operator returns true if all of the subquery values meet the condition.
+
+### SELECT INTO
+The SELECT INTO statement copies data from one table into a new table.
+```sql
+SELECT * INTO CustomersBackup2017
+FROM Customers; 
+```
+
+### STORED PROCEDURE
+A stored procedure is a prepared SQL code that you can save, so the code can be reused over and over again.
+```sql
+CREATE PROCEDURE SelectAllCustomers
+AS
+SELECT * FROM Customers
+GO;
+
+EXEC SelectAllCustomers;
+
+CREATE PROCEDURE SelectAllCustomers @City nvarchar(30), @PostalCode nvarchar(10)
+AS
+SELECT * FROM Customers WHERE City = @City AND PostalCode = @PostalCode
+GO;
+
+
+EXEC SelectAllCustomers City = "London", PostalCode = "WA1 1DP"; 
+
+# DATABASES
+
+```sql
+CREATE DATABASE testDB; 
+DROP DATABASE testDB;
+
+CREATE TABLE Persons (
+    PersonID int,
+    LastName varchar(255),
+    FirstName varchar(255),
+    Address varchar(255),
+    City varchar(255)
+);
+
+DROP TABLE Shippers;
+
+SQL ALTER TABLE Statement
+
+The ALTER TABLE statement is used to add, delete, or modify columns in an existing table.
+
+The ALTER TABLE statement is also used to add and drop various constraints on an existing table.
+
+```sql
+ALTER TABLE Customers ADD Email varchar(255);
+ALTER TABLE Customers DROP COLUMN Email;
+ALTER TABLE table_name
+ALTER COLUMN column_name datatype; 
+```
+
+### CONSTRAINS
+
+    NOT NULL - Ensures that a column cannot have a NULL value
+    UNIQUE - Ensures that all values in a column are different
+    PRIMARY KEY - A combination of a NOT NULL and UNIQUE. Uniquely identifies each row in a table
+    FOREIGN KEY - Uniquely identifies a row/record in another table
+    CHECK - Ensures that all values in a column satisfies a specific condition
+    DEFAULT - Sets a default value for a column when no value is specified
+    INDEX - Used to create and retrieve data from the database very quickly
+
+
+
+```
+
+
+
+```
+```
