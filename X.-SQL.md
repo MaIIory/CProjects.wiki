@@ -45,3 +45,9 @@ The DELETE statement is used to delete existing records in a table.
 DELETE FROM Customers WHERE CustomerName='Alfreds Futterkiste';
 ```
 
+### MIN MAX
+The MIN() function returns the smallest value of the selected column.
+The MAX() function returns the largest value of the selected column.
+```sql
+SELECT MIN(Price) AS SmallestPrice FROM Products;
+```
