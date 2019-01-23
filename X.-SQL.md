@@ -252,4 +252,15 @@ CREATE VIEW [Brazil Customers] AS
 SELECT CustomerName, ContactName
 FROM Customers
 WHERE Country = "Brazil"; 
+
+SELECT * FROM [Brazil Customers]; 
+
+--update
+CREATE OR REPLACE VIEW [Brazil Customers] AS
+SELECT CustomerName, ContactName, City
+FROM Customers
+WHERE Country = "Brazil"; 
+
+--drop
+DROP VIEW [Brazil Customers]; 
 ```
