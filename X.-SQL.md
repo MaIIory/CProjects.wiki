@@ -149,3 +149,12 @@ SELECT COUNT(CustomerID), Country
 FROM Customers
 GROUP BY Country;
 ```
+
+### HAVING
+The HAVING clause was added to SQL because the WHERE keyword could not be used with aggregate functions.
+```sql
+SELECT COUNT(CustomerID), Country
+FROM Customers
+GROUP BY Country
+HAVING COUNT(CustomerID) > 5;
+```
