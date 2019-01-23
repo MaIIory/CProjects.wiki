@@ -3,7 +3,7 @@ RDBMS - Relational Database Management System
 
 The Most Important SQL Commands
 
-    SELECT - extracts data from a database
+    SELECT - extracts data from a database (+ SELECT DISTINCT)
     UPDATE - updates data in a database
     DELETE - deletes data from a database
     INSERT INTO - inserts new data into a database
