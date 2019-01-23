@@ -59,3 +59,26 @@ The SUM() function returns the total sum of a numeric column.
 ```sql
 SELECT SUM(Quantity) FROM OrderDetails; 
 ```
+
+### LIKE
+The LIKE operator is used in a WHERE clause to search for a specified pattern in a column.
+There are two wildcards used in conjunction with the LIKE operator:
+    % - The percent sign represents zero, one, or multiple characters
+    _ - The underscore represents a single character
+```sql
+SELECT * FROM Customers
+WHERE CustomerName LIKE 'a%'; 
+```
+
+### IN
+The IN operator allows you to specify multiple values in a WHERE clause.
+The IN operator is a shorthand for multiple OR conditions.
+```sql
+WHERE Country NOT IN ('Germany', 'France', 'UK');
+```
+
+### ALIAS
+SQL aliases are used to give a table, or a column in a table, a temporary name.
+```sql
+SELECT CustomerID AS ID, CustomerName AS Customer FROM Customers; 
+```
