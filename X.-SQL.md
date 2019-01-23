@@ -51,3 +51,11 @@ The MAX() function returns the largest value of the selected column.
 ```sql
 SELECT MIN(Price) AS SmallestPrice FROM Products;
 ```
+
+### COUNT, AVG, SUM
+The COUNT() function returns the number of rows that matches a specified criteria.
+The AVG() function returns the average value of a numeric column.
+The SUM() function returns the total sum of a numeric column.
+```sql
+SELECT SUM(Quantity) FROM OrderDetails; 
+```
