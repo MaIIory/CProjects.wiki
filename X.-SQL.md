@@ -22,4 +22,6 @@ SELECT * FROM Customers WHERE Country='Germany' AND City='Berlin';
 ```
 ### ORDER BY
 The ORDER BY keyword is used to sort the result-set in ascending (ASC) or descending order (DESC).
+```
 SELECT * FROM Customers ORDER BY Country DESC; 
+```
