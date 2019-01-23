@@ -82,3 +82,12 @@ SQL aliases are used to give a table, or a column in a table, a temporary name.
 ```sql
 SELECT CustomerID AS ID, CustomerName AS Customer FROM Customers; 
 ```
+
+## JOINS
+
+    (INNER) JOIN: Returns records that have matching values in both tables
+    LEFT (OUTER) JOIN: Return all records from the left table, and the matched records from the right table
+    RIGHT (OUTER) JOIN: Return all records from the right table, and the matched records from the left table
+    FULL (OUTER) JOIN: Return all records when there is a match in either left or right table
+
+### INNER JOIN
