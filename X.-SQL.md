@@ -187,6 +187,16 @@ GO;
 EXEC SelectAllCustomers City = "London", PostalCode = "WA1 1DP"; 
 ```
 
+#### TRIGGERS
+A trigger is a special type of stored procedure that automatically executes when an event occurs in the database server.
+```sql
+CREATE TRIGGER reminder1  
+ON Sales.Customer  
+AFTER INSERT, UPDATE   
+AS RAISERROR ('Notify Customer Relations', 16, 10);  
+GO  
+```
+
 # DATABASES
 
 #### Basic Operations
