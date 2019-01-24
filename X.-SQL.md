@@ -134,7 +134,7 @@ The UNION operator is used to combine the result-set of two or more SELECT state
     The columns must also have similar data types
     The columns in each SELECT statement must also be in the same order
 
-```c#
+```sql
 SELECT City FROM Customers UNION SELECT City FROM Suppliers ORDER BY City;
 ```
 
