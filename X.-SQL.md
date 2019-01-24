@@ -184,8 +184,8 @@ AS
 SELECT * FROM Customers WHERE City = @City AND PostalCode = @PostalCode
 GO;
 
-
 EXEC SelectAllCustomers City = "London", PostalCode = "WA1 1DP"; 
+```
 
 # DATABASES
 
