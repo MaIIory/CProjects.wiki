@@ -128,7 +128,7 @@ ORDER BY Customers.CustomerName;
 A self JOIN is a regular join, but the table is joined with itself.
 
 #### UNION
-The UNION operator is used to combine the result-set of two or more SELECT statements.
+The UNION operator is used to combine the result-set of two or more SELECT statements. Union is distinct. Use UNION ALL to return all (duplicated) values.
 
     Each SELECT statement within UNION must have the same number of columns
     The columns must also have similar data types
