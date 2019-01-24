@@ -18,6 +18,7 @@ The Most Important SQL Commands
 #### WHERE
 The WHERE clause is used to filter records. The WHERE clause can be combined with AND, OR, and NOT operators.
 ```sql
+SELECT CustomerName, City FROM Customers;
 SELECT * FROM Customers WHERE Country='Germany' AND City='Berlin';
 ```
 #### ORDER BY
