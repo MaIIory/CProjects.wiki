@@ -225,6 +225,10 @@ ALTER COLUMN column_name datatype;
     DEFAULT - Sets a default value for a column when no value is specified
     INDEX - Used to create and retrieve data from the database very quickly
 
+```sql
+ALTER TABLE Persons ADD PRIMARY KEY (ID); 
+```
+
 
 #### VIEW
 In SQL, a view is a virtual table based on the result-set of an SQL statement.
