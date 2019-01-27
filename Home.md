@@ -27,5 +27,6 @@ Shift + F11 -> Step Out<br>
 HTTP - Hypertext Transfer Protocol
 HTML - Hypertext Markup Language
 XML - Extensible Markup Language
-CRUD
-REST
+CRUD -
+REST - 
+API - 
