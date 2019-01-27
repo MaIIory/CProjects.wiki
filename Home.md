@@ -24,10 +24,10 @@ F11 -> Step Into (e.x. method)<br>
 Shift + F11 -> Step Out<br>
 
 ### Abbreviations
-HTTP - Hypertext Transfer Protocol
-HTML - Hypertext Markup Language
-XML - Extensible Markup Language
-CRUD -
-REST - 
-API - Application Programming Interface
-ACID - Atomicity, Consistency, Isolation, Durability
+HTTP - Hypertext Transfer Protocol <br />
+HTML - Hypertext Markup Language <br />
+XML - Extensible Markup Language <br />
+CRUD - <br />
+REST -  <br />
+API - Application Programming Interface <br />
+ACID - Atomicity, Consistency, Isolation, Durability <br />
