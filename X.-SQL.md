@@ -239,6 +239,15 @@ ALTER COLUMN column_name datatype;
 ALTER TABLE Persons ADD PRIMARY KEY (ID); 
 ```
 
+### INDEX
+The CREATE INDEX statement is used to create indexes in tables.
+
+Indexes are used to retrieve data from the database very fast. The users cannot see the indexes, they are just used to speed up searches/queries.
+```sql
+CREATE INDEX idx_lastname ON Persons (LastName); 
+DROP INDEX index_name ON table_name;
+```
+
 
 #### VIEW
 In SQL, a view is a virtual table based on the result-set of an SQL statement.
