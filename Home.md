@@ -30,3 +30,4 @@ XML - Extensible Markup Language
 CRUD -
 REST - 
 API - 
+ACID - atomicity, consistency, isolation, durability
