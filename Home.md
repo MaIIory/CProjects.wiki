@@ -28,6 +28,6 @@ HTTP - Hypertext Transfer Protocol <br />
 HTML - Hypertext Markup Language <br />
 XML - Extensible Markup Language <br />
 CRUD - CREATE,READ,UPDATE,DELETE oznacza podstawowe operacje implementowane w aplikacjach bazodanowych. Każdy człon tego skrótu może być realizowany przez standardowe instrukcje SQL, metody HTTP oraz operacje DDS:  <br />
-REST -  <br />
+REST - Representional State Transfer <br />
 API - Application Programming Interface <br />
 ACID - Atomicity, Consistency, Isolation, Durability <br />
