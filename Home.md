@@ -22,3 +22,10 @@ Ctrl + Shift + F9 -> Delete all breakpoints<br>
 F10 -> Step Over<br>
 F11 -> Step Into (e.x. method)<br>
 Shift + F11 -> Step Out<br>
+
+### Abbreviations
+HTTP - Hypertext Transfer Protocol
+HTML - Hypertext Markup Language
+XML - Extensible Markup Language
+CRUD
+REST
