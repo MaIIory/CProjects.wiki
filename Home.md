@@ -29,5 +29,5 @@ HTML - Hypertext Markup Language
 XML - Extensible Markup Language
 CRUD -
 REST - 
-API - 
-ACID - atomicity, consistency, isolation, durability
+API - Application Programming Interface
+ACID - Atomicity, Consistency, Isolation, Durability
