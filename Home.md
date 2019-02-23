@@ -20,7 +20,7 @@ Debugging:<br>
 F9 -> breakpoint<br>
 Ctrl + Shift + F9 -> Delete all breakpoints<br>
 F10 -> Step Over<br>
-F11 -> Step Into (e.x. method)<br>
+F11 -> Step Into (e.g. method)<br>
 Shift + F11 -> Step Out<br>
 
 ### Abbreviations
